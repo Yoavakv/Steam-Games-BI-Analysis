@@ -1,0 +1,14 @@
+# Local source datasets and generated tables
+data/*.csv
+data/processed/
+# Python and notebooks
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
